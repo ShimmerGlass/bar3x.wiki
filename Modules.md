@@ -7,6 +7,8 @@ Parameters are used as XML attributes, example:
 # Table of content
 * [DateTime](#datetime)
 * [CPU](#cpu)
+* [RAM](#ram)
+* [DiskUsage](#diskusage)
 
 # Modules 
 
@@ -36,7 +38,6 @@ Offset|`-0700` `-07` `-07:00` `Z07:00`
 
 ## CPU ![image](https://user-images.githubusercontent.com/1712219/86246100-bf81a300-bbaa-11ea-97e6-1145ea3ec8ee.png)
 
-
 Display CPU usage, process using the most CPU and per-core usage
 
 Example: `<CPU />`
@@ -50,7 +51,9 @@ Example: `<CPU />`
 
 ## RAM ![image](https://user-images.githubusercontent.com/1712219/86484149-e03a2c00-bd55-11ea-885d-5ef0f2a2329b.png)
 
-Example: `<Ram />`
+Display RAM usage and process using the most RAM
+
+Example: `<RAM />`
 
 ### Parameters
 * `Format`: _(enum)_: How do to display usage value. **Default:** `free`
@@ -59,5 +62,16 @@ Example: `<Ram />`
   * `used-percent`: Show used RAM in percent
 * `ShowBar`: _(bool)_: Display RAM usage Bar. **Default:** `true`
 * `ShowMaxProcess`: _(bool)_: Display the name of the process using the most RAM. **Default:** `true`
+* `OnLeftClick` _(handler)_: **Default:** do nothing
+* `OnRightClick` _(handler)_: **Default:** do nothing
+
+## DiskUsage ![image](https://user-images.githubusercontent.com/1712219/86485058-05c83500-bd58-11ea-9a86-b6fb1f3a62e6.png)
+
+Display the usage of a given mountpoint
+
+Example: `<DiskUsage MountPoint="/" />`
+
+### Parameters
+* `Mountpoint`: _(string)_: Mountpoint the show the usage for. **Default:** `/`
 * `OnLeftClick` _(handler)_: **Default:** do nothing
 * `OnRightClick` _(handler)_: **Default:** do nothing
