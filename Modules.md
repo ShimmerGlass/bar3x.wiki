@@ -101,6 +101,8 @@ Example: `<DiskBandwidth Dev="sda2,sdb1" />`
 ### Parameters
 * `Devs`: _(string list)_: Devices to watch. **Required**
 * `ShowLabel`: _(bool)_: Show the device name(s)
+* `OnLeftClick` _(handler)_: **Default:** do nothing
+* `OnRightClick` _(handler)_: **Default:** do nothing
 
 ## Interface
 
@@ -114,6 +116,8 @@ Example: `<Interface Iface="enp3s0" />`
 * `Iface`: _(string)_: Interface to watch. **Required**
 * `ShowLabel`: _(bool)_: Show the interface name. **Default:** `true`
 * `Unit`: _(enum:_ `bits` / `bytes`_)_: Unit to use for the counters. **Default:** `bytes`
+* `OnLeftClick` _(handler)_: **Default:** do nothing
+* `OnRightClick` _(handler)_: **Default:** do nothing
 
 ## VPN
 
@@ -123,6 +127,11 @@ Display an icon when a VPN connection is active. Supports: NetworkManager
 
 Example: `<VPN />`
 
+### Parameters
+
+* `OnLeftClick` _(handler)_: **Default:** do nothing
+* `OnRightClick` _(handler)_: **Default:** do nothing
+
 ## Volume
 
 ![image](https://user-images.githubusercontent.com/1712219/86493625-7ed48600-bd72-11ea-80a0-3db58e6adc3c.png)
@@ -130,6 +139,11 @@ Example: `<VPN />`
 Display the sound volume. Supports: Pulseaudio.
 
 Example: `<Volume />`
+
+### Parameters
+
+* `OnLeftClick` _(handler)_: **Default:** do nothing
+* `OnRightClick` _(handler)_: **Default:** do nothing
 
 ## Weather
 
@@ -143,6 +157,8 @@ Example: `<Weather ApiKey="<your_api_key>" Location="London, GB" />`
 * `ApiKey`: _(string)_: OpenWeatherMap API key. **Required**. Get your API key here: https://openweathermap.org/appid
 * `Location`: _(string)_: Location. **Required**. Get the location name by going to https://openweathermap.org/ and copying the text from "Weather in ..."
 * `Unit`: _(enum:_ `C` / `F`_)_: Celcius or Fahrenheit. **Default:** `C`
+* `OnLeftClick` _(handler)_: **Default:** do nothing
+* `OnRightClick` _(handler)_: **Default:** do nothing
 
 ## Music
 
@@ -155,6 +171,8 @@ Example: `<Music SpotifyKeyID="<your_key_id>" SpotifyKeySecret="<your_key_secret
 ### Parameters
 * `SpotifyKeyID`: _(string)_: Spotify API ID. **Required**. Get it here: https://developer.spotify.com/documentation/general/guides/app-settings/#register-your-app
 * `SpotifyKeySecret`: _(string)_: Spotify API Secret. **Required**. Get it with you API ID above
+* `OnLeftClick` _(handler)_: **Default:** do nothing
+* `OnRightClick` _(handler)_: **Default:** do nothing
 
 ## Cmd
 
@@ -185,3 +203,5 @@ Create your own custom modules
 * `Format`: _(enum)_: How to parse the command output. **Default:** `markup`
   * `plain`: Output is used as simple text
   * `markup`: Output is parsed using `bar3x` markup language
+* `OnLeftClick` _(handler)_: **Default:** do nothing
+* `OnRightClick` _(handler)_: **Default:** do nothing
