@@ -87,22 +87,23 @@ Example: `<DiskUsage MountPoint="/" />`
 
 ![image](https://user-images.githubusercontent.com/1712219/86485935-4f198400-bd5a-11ea-927a-1bc78c0ad09c.png)
 
-Display block device(s) throughput
+Display block device(s) throughput. RX on the left, TX on the right.
 
 Example: `<DiskBandwidth Dev="sda2,sdb1" />`
 
 ### Parameters
-* `Devs`: _(string list)_: Devices to watch
+* `Devs`: _(string list)_: Devices to watch. **Required**
 * `ShowLabel`: _(bool)_: Show the device name(s)
 
 ## Interface
 
 ![image](https://user-images.githubusercontent.com/1712219/86493338-7af43400-bd71-11ea-953b-8129c008897b.png)
 
-Display a network interface throughput
+Display a network interface throughput. RX on the left, TX on the right.
 
 Example: `<Interface Iface="enp3s0" />`
 
 ### Parameters
-* `Iface`: _(string)_: Interface to watch
-* `ShowLabel`: _(bool)_: Show the device name(s)
+* `Iface`: _(string)_: Interface to watch. **Required**
+* `ShowLabel`: _(bool)_: Show the interface name. **Default:** `true`
+* `Unit`: _(enum:_ `bits` / `bytes`_)_: Unit to use for the counters. **Default:** `bytes`
