@@ -1,6 +1,6 @@
 Here is a list of built-in modules in `bar3x`
 Parameters are used as XML attributes, example: 
-```
+```xml
 <DateTime Timezone="EST" />
 ```
 
