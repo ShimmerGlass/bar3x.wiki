@@ -17,7 +17,9 @@ Example: `<DateTime />`
 
 ### Parameters
 * `Timezone` _(string)_: **Default:** system timezone
-* `Format` _(string)_:  date/time format, in Golang format. **Default:** `Mon Jan 2 3:04 PM`
+* `Format` _(string)_:  date/time format, in Golang format. **Default:** `Mon Jan 2 3:04 PM`, see below for formating options
+* `OnLeftClick` _(handler)_: **Default:** open `gnome-calendar`
+* `OnRightClick` _(handler)_: **Default:** do nothing
 
 Type|Options
 ----|--------
@@ -40,6 +42,22 @@ Display CPU usage, process using the most CPU and per-core usage
 Example: `<CPU />`
 
 ### Parameters
-* `PerCoreBars`: _(bool)_: Display per core bars. **Default:** `true`
-* `MaxProcess`: _(bool)_: Display the name of the process using the most CPU. **Default:** `true`
-* `AVGBar`: _(bool)_: Display per core bars. **Default:** `true`
+* `ShowPerCoreBars`: _(bool)_: Display per core bars. **Default:** `true`
+* `ShowMaxProcess`: _(bool)_: Display the name of the process using the most CPU. **Default:** `true`
+* `ShowAvgBar`: _(bool)_: Display overall CPU usage bar. **Default:** `true`
+* `OnLeftClick` _(handler)_: **Default:** do nothing
+* `OnRightClick` _(handler)_: **Default:** do nothing
+
+## RAM ![image](https://user-images.githubusercontent.com/1712219/86484149-e03a2c00-bd55-11ea-885d-5ef0f2a2329b.png)
+
+Example: `<Ram />`
+
+### Parameters
+* `Format`: _(enum)_: How do to display usage value. **Default:** `free`
+  * `free`: Show available (free + cached) RAM in bytes
+  * `used`: Show used (total - free - cached) RAM in bytes
+  * `used-percent`: Show used RAM in percent
+* `ShowBar`: _(bool)_: Display RAM usage Bar. **Default:** `true`
+* `ShowMaxProcess`: _(bool)_: Display the name of the process using the most RAM. **Default:** `true`
+* `OnLeftClick` _(handler)_: **Default:** do nothing
+* `OnRightClick` _(handler)_: **Default:** do nothing
