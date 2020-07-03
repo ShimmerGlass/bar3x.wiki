@@ -38,3 +38,16 @@ Variables can also be declared, overridden per element and their children, allow
 </ModuleRow>
 ```
 
+## Elements
+
+### Text
+Display text
+
+Example: `<Text>Hello World!</Text>`
+
+#### Parameters
+* `Font`: _(string)_: **Default:** `{text_font}`
+* `FontSize`: _(float)_: **Default:** `{text_font_size}`
+* `Color`: _(color)_: **Default:** `{text_color}`
+* `MaxWidth`: _(int)_: Shorten the text with an "…" to fit value. **Default:** Unset
+
