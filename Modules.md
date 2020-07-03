@@ -9,6 +9,8 @@ Parameters are used as XML attributes, example:
 * [CPU](#cpu)
 * [RAM](#ram)
 * [DiskUsage](#diskusage)
+* [DiskBandwidth](#diskbandwidth)
+* [Interface](#interface)
 
 # Modules 
 
@@ -107,3 +109,15 @@ Example: `<Interface Iface="enp3s0" />`
 * `Iface`: _(string)_: Interface to watch. **Required**
 * `ShowLabel`: _(bool)_: Show the interface name. **Default:** `true`
 * `Unit`: _(enum:_ `bits` / `bytes`_)_: Unit to use for the counters. **Default:** `bytes`
+
+## VPN
+
+![image](https://user-images.githubusercontent.com/1712219/86493828-4ed9b280-bd73-11ea-9a30-4bc9e6dff18d.png)
+
+Display an icon when a VPN connection is active. Supports: NetworkManager
+
+## Volume
+
+![image](https://user-images.githubusercontent.com/1712219/86493625-7ed48600-bd72-11ea-80a0-3db58e6adc3c.png)
+
+Display the sound volume. Supports: Pulseaudio.
