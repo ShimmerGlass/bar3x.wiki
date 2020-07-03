@@ -11,6 +11,11 @@ Parameters are used as XML attributes, example:
 * [DiskUsage](#diskusage)
 * [DiskBandwidth](#diskbandwidth)
 * [Interface](#interface)
+* [VPN](#vpn)
+* [Volume](#volume)
+* [Weather](#weather)
+* [Music](#music)
+* [Cmd](#cmd) - Custom command
 
 # Modules 
 
@@ -150,3 +155,33 @@ Example: `<Music SpotifyKeyID="<your_key_id>" SpotifyKeySecret="<your_key_secret
 ### Parameters
 * `SpotifyKeyID`: _(string)_: Spotify API ID. **Required**. Get it here: https://developer.spotify.com/documentation/general/guides/app-settings/#register-your-app
 * `SpotifyKeySecret`: _(string)_: Spotify API Secret. **Required**. Get it with you API ID above
+
+## Cmd
+
+Create your own custom modules 
+
+### Examples 
+
+#### External script 
+```xml
+<Cmd>my_script.sh</Cmd>
+```
+
+#### Docker container counter
+```xml
+<Cmd><![CDATA[
+  count=$(docker ps | sed 1d | wc -l)
+  echo -e "<Row><Sizer PaddingRight=\"{h_padding}\"><Icon>\uf308</Icon></Sizer><Text>$count</Text></Row>"
+]]></Cmd>
+```
+
+#### Plain text
+```xml
+<Cmd Format="plain" Interval="15m">curl -4 -sf ifconfig.co</Cmd>
+```
+
+### Parameters
+* `Interval`: _(duration)_: Interval to run the command at. **Default:** `1s`. Examples: `30s`, `2m15s`, `300ms`
+* `Format`: _(enum)_: How to parse the command output. **Default:** `markup`
+  * `plain`: Output is used as simple text
+  * `markup`: Output is parsed using `bar3x` markup language
