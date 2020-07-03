@@ -143,3 +143,9 @@ Example: `<Weather ApiKey="<your_api_key>" Location="London, GB" />`
 
 ![image](https://user-images.githubusercontent.com/1712219/86494498-a8db7780-bd75-11ea-9eb1-5632764231c5.png)
 
+Display current playing music. Supports: Spotify
+
+Example: `<Music SpotifyKeyID="<your_key_id>" SpotifyKeySecret="<your_key_secret>" />`
+
+### Parameters
+
