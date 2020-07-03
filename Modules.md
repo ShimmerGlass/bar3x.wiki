@@ -116,8 +116,30 @@ Example: `<Interface Iface="enp3s0" />`
 
 Display an icon when a VPN connection is active. Supports: NetworkManager
 
+Example: `<VPN />`
+
 ## Volume
 
 ![image](https://user-images.githubusercontent.com/1712219/86493625-7ed48600-bd72-11ea-80a0-3db58e6adc3c.png)
 
 Display the sound volume. Supports: Pulseaudio.
+
+Example: `<Volume />`
+
+## Weather
+
+![image](https://user-images.githubusercontent.com/1712219/86493980-e4754200-bd73-11ea-9602-1e731f20c538.png)
+
+Display the weather as an icon and the temperature from OpenWeatherMap
+
+Example: `<Weather ApiKey="<your_api_key>" Location="London, GB" />`
+
+### Parameters
+* `ApiKey`: _(string)_: OpenWeatherMap API key. **Required**. Get your API key here: https://openweathermap.org/appid
+* `Location`: _(string)_: Location. **Required**. Get the location name by going to https://openweathermap.org/ and copying the text from "Weather in ..."
+* `Unit`: _(enum:_ `C` / `F`_)_: Celcius or Fahrenheit. **Default:** `C`
+
+## Music
+
+![image](https://user-images.githubusercontent.com/1712219/86494498-a8db7780-bd75-11ea-9eb1-5632764231c5.png)
+
