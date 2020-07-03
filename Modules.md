@@ -148,4 +148,5 @@ Display current playing music. Supports: Spotify
 Example: `<Music SpotifyKeyID="<your_key_id>" SpotifyKeySecret="<your_key_secret>" />`
 
 ### Parameters
-
+* `SpotifyKeyID`: _(string)_: Spotify API ID. **Required**. Get it here: https://developer.spotify.com/documentation/general/guides/app-settings/#register-your-app
+* `SpotifyKeySecret`: _(string)_: Spotify API Secret. **Required**. Get it with you API ID above
