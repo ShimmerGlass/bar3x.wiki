@@ -70,13 +70,39 @@ Example: `<RAM />`
 * `OnLeftClick` _(handler)_: **Default:** do nothing
 * `OnRightClick` _(handler)_: **Default:** do nothing
 
-## DiskUsage ![image](https://user-images.githubusercontent.com/1712219/86485058-05c83500-bd58-11ea-9a86-b6fb1f3a62e6.png)
+## DiskUsage
+
+![image](https://user-images.githubusercontent.com/1712219/86485058-05c83500-bd58-11ea-9a86-b6fb1f3a62e6.png)
 
 Display the usage of a given mountpoint
 
 Example: `<DiskUsage MountPoint="/" />`
 
 ### Parameters
-* `Mountpoint`: _(string)_: Mountpoint the show the usage for. **Default:** `/`
+* `MountPoint`: _(string)_: Mountpoint the show the usage for. **Default:** `/`, can
 * `OnLeftClick` _(handler)_: **Default:** do nothing
 * `OnRightClick` _(handler)_: **Default:** do nothing
+
+## DiskBandwidth
+
+![image](https://user-images.githubusercontent.com/1712219/86485935-4f198400-bd5a-11ea-927a-1bc78c0ad09c.png)
+
+Display block device(s) throughput
+
+Example: `<DiskBandwidth Dev="sda2,sdb1" />`
+
+### Parameters
+* `Devs`: _(string list)_: Devices to watch
+* `ShowLabel`: _(bool)_: Show the device name(s)
+
+## Interface
+
+![image](https://user-images.githubusercontent.com/1712219/86493338-7af43400-bd71-11ea-953b-8129c008897b.png)
+
+Display a network interface throughput
+
+Example: `<Interface Iface="enp3s0" />`
+
+### Parameters
+* `Iface`: _(string)_: Interface to watch
+* `ShowLabel`: _(bool)_: Show the device name(s)
