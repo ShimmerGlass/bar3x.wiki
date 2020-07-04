@@ -51,3 +51,8 @@ Example: `<Text>Hello World!</Text>`
 * `Color`: _(color)_: **Default:** `{text_color}`
 * `MaxWidth`: _(int)_: Shorten the text with an "…" to fit value. **Default:** Unset
 
+### Icon
+Same as text but with default values reading from `{icon_*}` variables
+
+
+
