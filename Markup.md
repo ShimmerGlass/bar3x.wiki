@@ -148,3 +148,19 @@ Example: `<Row><Image ...><Text ...></Row>`
 
 #### Parameters
 * `Align`: _(enum:_ `top` / `middle` / `right`_)_: How to align children with respect to the tallest one. **Default:** `middle`
+
+### Layers
+Arrange children on top of one another
+
+Example: `<Layers><Image Path="background.png"><Text>Hello</Text></Layers>`
+
+#### Parameters 
+* `HAlign`: _(enum:_ `left` / `center` / `right`_)_: How to align children with respect to the widest one. **Default:** `center`
+* `VAlign`: _(enum:_ `top` / `middle` / `right`_)_: How to align children with respect to the tallest one. **Default:** `middle`
+
+### Pattern
+Repeat its child to cover an area.
+
+#### Parameters
+* `Width`: _(int)_: **Required**
+* `Height`: _(int)_: **Required**
