@@ -46,7 +46,7 @@ Display text
 Example: `<Text>Hello World!</Text>`
 
 #### Parameters
-* `Font`: _(string)_: **Default:** `{text_font}`
+* `Font`: _(string)_: A system font name, or `base64:<base64 encoded ttf>` **Default:** `{text_font}`
 * `FontSize`: _(float)_: **Default:** `{text_font_size}`
 * `Color`: _(color)_: **Default:** `{text_color}`
 * `MaxWidth`: _(int)_: Shorten the text with an "…" to fit value. **Default:** Unset
@@ -54,5 +54,65 @@ Example: `<Text>Hello World!</Text>`
 ### Icon
 Same as text but with default values reading from `{icon_*}` variables
 
+### Image
+Display an image
 
+Example: `<Image Path="icon.png" Width="25" Height="25" />`
 
+#### Parameters
+* `Path`: _(string)_: Path to the image
+* `Image`: _(object)_: Image object, used internally 
+* `Width`: _(int)_: Resize the image to this width. **Default:** Source image width
+* `Height`: _(int)_: Resize the image to this heigh. **Default:** Source image height
+
+### Bar
+A progress bar
+
+Example: `<Bar Width="100" Height="15" Radius="2" FgColor="{accent_color}" BgColor="{neutral_color}" Value="0.5" />`
+
+#### Parameters
+* `Value`: _(float:_ `0.0` to `1.0`_)_: How much to fill the bar. **Default:** `0`
+* `Direction`: _(enum:_ `bottom-top` / `left-right`_)_: Bar direction. **Default:** `bottom-top`
+* `Width`: _(int)_: **Required**
+* `Height`: _(int)_: **Required**
+* `FgColor`: _(color)_: Color of the bar filled portion. **Required**
+* `BgColor`: _(color)_: Color of the bar background portion. **Required**
+* `Radius`: _(int)_: How much to "round" the corners. **Default:** `0`
+
+### Graph
+A bar graph
+
+Example: `<Graph Color="{neutral_color}" Width="100" Height="{bar_height}" Values="0.5,0.8,1" />`
+
+#### Parameters
+* `Data`: _(float list:_ `0.0` to `1.0`_)_: Graph data points. **Required**
+* `Direction`: _(enum:_ `up` / `down`_)_: Graph direction. **Default:* `up`
+* `Width`: _(int)_: **Required**
+* `Height`: _(int)_: **Required**
+* `Color`: _(color)_: Color of the graph bars`. **Required**
+
+### Sizer
+Control the space taken, padding, and alignment of an element
+
+Examples :
+
+Reserve space for text and align it to the right :
+```xml
+<Sizer Width="60" HAlign="right">
+  <Text MaxWidth="60">Hello</Text>
+</Sizer>
+```
+
+Add padding around an icon : 
+```xml
+<Sizer PaddingRight="{h_padding}">
+  <Icon>{icons.chip}</Icon>
+</Sizer>
+```
+
+#### Parameters 
+* `VAlign`: _(enum:_ `top` / `middle` / `bottom`_)_: Vertical align, only useful when `Height` is set. **Default:** `middle`
+* `HAlign`: _(enum:_ `left` / `center` / `right`_)_: Horizontal align, only useful when `Width` is set. **Default:** `center`
+* `Width`: _(int)_: **Default:** Child's width
+* `Height`: _(int)_: **Default:** Child's height
+* `Padding{Top,Right,Bottom,Left}`: _(int)_: Add space arround the child. **Default:** `0` 
