@@ -202,6 +202,6 @@ Create your own custom modules
 * `Interval`: _(duration)_: Interval to run the command at. **Default:** `1s`. Examples: `30s`, `2m15s`, `300ms`
 * `Format`: _(enum)_: How to parse the command output. **Default:** `markup`
   * `plain`: Output is used as simple text
-  * `markup`: Output is parsed using `bar3x` markup language
+  * `markup`: Output is parsed using `bar3x` markup language. See [Markup documentation](https://github.com/ShimmerGlass/bar3x/wiki/Markup) for more details
 * `OnLeftClick` _(handler)_: **Default:** do nothing
 * `OnRightClick` _(handler)_: **Default:** do nothing
