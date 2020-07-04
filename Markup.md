@@ -116,3 +116,35 @@ Add padding around an icon :
 * `Width`: _(int)_: **Default:** Child's width
 * `Height`: _(int)_: **Default:** Child's height
 * `Padding{Top,Right,Bottom,Left}`: _(int)_: Add space arround the child. **Default:** `0` 
+
+### Col
+Arrange children in a column.
+
+Makes available the following variables to its children : 
+* `index`: The child index in the Col
+* `visible_index`: The child index in the Col, ignoring elements set to `Visible="false"`
+* `is_first`: `true` if first child in the Col
+* `is_last`: `true` if last child in the Col
+* `is_first_visible`: `true` if first visible child in the Col
+* `is_last_visible`: `true` if last visible child in the Col
+
+Example: `<Col><Image ...><Text ...></Col>`
+
+#### Parameters
+* `Align`: _(enum:_ `left` / `center` / `right`_)_: How to align children with respect to the widest one. **Default:** `center`
+
+### Row
+Arrange children in a row.
+
+Makes available the following variables to its children : 
+* `index`: The child index in the Row
+* `visible_index`: The child index in the Row, ignoring elements set to `Visible="false"`
+* `is_first`: `true` if first child in the Row
+* `is_last`: `true` if last child in the Row
+* `is_first_visible`: `true` if first visible child in the Row
+* `is_last_visible`: `true` if last visible child in the Row
+
+Example: `<Row><Image ...><Text ...></Row>`
+
+#### Parameters
+* `Align`: _(enum:_ `top` / `middle` / `right`_)_: How to align children with respect to the tallest one. **Default:** `middle`
