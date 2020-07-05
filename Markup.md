@@ -40,6 +40,17 @@ Variables can also be declared, overridden per element and their children, allow
 
 ## Elements
 
+* [Text](#text)
+* [Icon](#icon)
+* [Image](#image)
+* [Bar](#bar)
+* [Graph](#graph)
+* [Sizer](#sizer)
+* [Col](#col)
+* [Row](#row)
+* [layers](#layers)
+* [Pattern](#pattern)
+
 ### Text
 Display text
 
