@@ -36,7 +36,7 @@ Type|Options
 ----|--------
 Year|`06` `2006`
 Month|`01` `1` `Jan` `January`
-Day|`02` `_2` (width two, right justified)
+Day|`02` `2` `_2` (width two, right justified)
 Weekday|`Mon` `Monday`
 Hours|`03` `3` `15`
 Minutes|`04` `4`
