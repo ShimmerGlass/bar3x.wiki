@@ -43,6 +43,7 @@ Variables can also be declared, overridden per element and their children, allow
 * [Text](#text)
 * [Icon](#icon)
 * [Image](#image)
+* [Rect](#rect)
 * [Bar](#bar)
 * [Graph](#graph)
 * [Sizer](#sizer)
@@ -69,6 +70,25 @@ Same as text but with default values reading from `{icon_*}` variables
 Display an image
 
 Example: `<Image Path="icon.png" Width="25" Height="25" />`
+
+### Rect
+Display a solid color rectangle. Can accept a single child.
+
+Example: `<Rect Width="10" Heigh="10" Color="{neutral_color}" />`
+
+With a child: 
+```xml 
+<Rect Color="{neutral_color}">
+  <Sizer Height="{bar_height - v_padding * 2}" PaddingLeft="{h_padding}" PaddingRight="{h_padding}">
+    <Text>Hello !</Text>
+  </Sizer>
+</Rect>
+```
+
+#### Parameters
+* `Width`: _(int)_: **Default:** Child's width
+* `Height`: _(int)_: **Default:** Child's height
+* `Color`: _(color)_: Color of the rectangle`. **Required**
 
 #### Parameters
 * `Path`: _(string)_: Path to the image
