@@ -94,7 +94,7 @@ With a child:
 #### Parameters
 * `Width`: _(int)_: **Default:** Child's width
 * `Height`: _(int)_: **Default:** Child's height
-* `Color`: _(color)_: Color of the rectangle`. **Required**
+* `Color`: _(color)_: Color of the rectangle. **Required**
 
 ### Bar
 A progress bar
@@ -120,7 +120,7 @@ Example: `<Graph Color="{neutral_color}" Width="100" Height="{bar_height}" Value
 * `Direction`: _(enum:_ `up` / `down`_)_: Graph direction. **Default:* `up`
 * `Width`: _(int)_: **Required**
 * `Height`: _(int)_: **Required**
-* `Color`: _(color)_: Color of the graph bars`. **Required**
+* `Color`: _(color)_: Color of the graph bars. **Required**
 
 ### Sizer
 Control the space taken, padding, and alignment of an element
