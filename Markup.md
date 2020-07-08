@@ -71,6 +71,12 @@ Display an image
 
 Example: `<Image Path="icon.png" Width="25" Height="25" />`
 
+#### Parameters
+* `Path`: _(string)_: Path to the image
+* `Image`: _(object)_: Image object, used internally 
+* `Width`: _(int)_: Resize the image to this width. **Default:** Source image width
+* `Height`: _(int)_: Resize the image to this heigh. **Default:** Source image height
+
 ### Rect
 Display a solid color rectangle. Can accept a single child.
 
@@ -89,12 +95,6 @@ With a child:
 * `Width`: _(int)_: **Default:** Child's width
 * `Height`: _(int)_: **Default:** Child's height
 * `Color`: _(color)_: Color of the rectangle`. **Required**
-
-#### Parameters
-* `Path`: _(string)_: Path to the image
-* `Image`: _(object)_: Image object, used internally 
-* `Width`: _(int)_: Resize the image to this width. **Default:** Source image width
-* `Height`: _(int)_: Resize the image to this heigh. **Default:** Source image height
 
 ### Bar
 A progress bar
