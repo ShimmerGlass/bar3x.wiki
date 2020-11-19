@@ -15,6 +15,7 @@ Parameters are used as XML attributes, example:
 * [Volume](#volume)
 * [Weather](#weather)
 * [Music](#music)
+* [Workspaces](#workspaces)
 * [Cmd](#cmd) - Custom command
 
 # Modules 
@@ -173,6 +174,16 @@ Example: `<Music SpotifyKeyID="<your_key_id>" SpotifyKeySecret="<your_key_secret
 * `SpotifyKeySecret`: _(string)_: Spotify API Secret. **Required**. Get it with you API ID above
 * `OnLeftClick` _(handler)_: **Default:** do nothing
 * `OnRightClick` _(handler)_: **Default:** do nothing
+
+## Workspaces
+
+Display workspace indicators. Supports: i3
+
+Example: `<Workspace MaxWidth="100" />`
+
+### Parameters
+* `MaxWidth`: _(int)_: Max width of each indicator. **Default:** no limit
+
 
 ## Cmd
 
