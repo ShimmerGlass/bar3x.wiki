@@ -179,7 +179,7 @@ Example: `<Music SpotifyKeyID="<your_key_id>" SpotifyKeySecret="<your_key_secret
 
 Display workspace indicators. Supports: i3
 
-Example: `<Workspace MaxWidth="100" />`
+Example: `<Workspaces MaxWidth="100" />`
 
 ### Parameters
 * `MaxWidth`: _(int)_: Max width of each indicator. **Default:** no limit
